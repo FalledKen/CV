@@ -16,7 +16,7 @@
       "Full Stack Developer",
     ),
   ),
-  profile-picture: image("./profile.png"),
+  //profile-picture: image("./profile.png"),
   language: "en",
   font: "Times New Roman",
   // Remove the following line to show the footer

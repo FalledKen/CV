@@ -15,7 +15,7 @@
       "Full Stack Developer",
     ),
   ),
-  profile-picture: none,
+  //profile-picture: image("./profile.png"),
   language: "sp",
 )
 
