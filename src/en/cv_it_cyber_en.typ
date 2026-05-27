@@ -10,7 +10,7 @@
     github:    author-info.github,
     linkedin:  author-info.linkedin,
     address:   author-info.address,
-    positions: ("IT/Network Technician", "Support & Cybersecurity"),
+    positions: ("IT / Network Technician", "Work-Study – Oct. 2026 · 1 month school / 1 month company"),
   ),
   date: datetime.today().display(),
   language: "en",
@@ -18,6 +18,8 @@
   show-footer: false,
   profile-picture: none,
 )
+
+#set text(size: 12pt)
 
 // ─────────────────────────────────────────────────────────────────────────────
 = Education
@@ -36,7 +38,7 @@
 #resume-entry(
   title: "CCNA Training – Practical Level Acquired",
   location: "CESI / Personal",
-  date: "Avr-Juil 2026",
+  date: "Apr. 2026 – ongoing",
   description: "Cisco Certified Network Associate",
 )
 #resume-item[
@@ -50,9 +52,6 @@
   date: "2023 – 2024",
   description: "EIGSI La Rochelle",
 )
-#resume-item[
-  - Mathematics, physics, engineering sciences, computer science introduction
-]
 
 #resume-entry(
   title: "General Baccalaureate – Math / Physics / Computer Science",
@@ -60,9 +59,6 @@
   date: "2020 – 2023",
   description: "Lycée Sasserno",
 )
-#resume-item[
-  - Computer Science: networks, systems, algorithms, programming
-]
 
 // ─────────────────────────────────────────────────────────────────────────────
 = Experience
@@ -70,7 +66,7 @@
 #resume-entry(
   title: "Developer – International Internship",
   location: "Sindelfingen, Germany",
-  date: "Avr-Juil 2026",
+  date: "Apr. 2026 – ongoing",
   description: "InnovaPhone AG",
 )
 #resume-item[
@@ -80,49 +76,19 @@
   - Technical troubleshooting and user support in international environment
 ]
 
-#resume-entry(
-  title: "Cashier Host",
-  location: "Villeneuve-Loubet (06), France",
-  date: "Sept. 2025 – Mar. 2026",
-  description: "Grand Frais",
-)
-
-#resume-entry(
-  title: "Freelance – AI Data Annotation",
-  location: "Remote",
-  date: "Apr. 2025 – present",
-  description: "DataAnnotation",
-)
-#resume-item[
-  - AI model training and evaluation
-  - Response analysis and validation following strict protocols
-]
-
-#resume-entry(
-  title: "Industrial Work Placement",
-  location: "France",
-  date: "Jul. – Aug. 2024",
-  description: "Leloutre Industrie",
-)
-#resume-item[
-  - Discovery of industrial manufacturing environment
-  - Sheet metal machining: laser cutting and punching operations
-]
-
 // ─────────────────────────────────────────────────────────────────────────────
 = Projects
 
 #resume-entry(
   title: "Neighborhood Network Design – CCNA",
   location: "CESI Training",
-  date: "Avr-Juil 2026",
+  date: "Apr. – Jul. 2026",
   description: "Complex network architecture project",
 )
 #resume-item[
   - Complex multi-site network architecture with *Packet Tracer*
   - Advanced routing and switching configuration, *VLAN* segmentation
-  - Subnet design and topology planning
-  - Network troubleshooting and performance optimization
+  - Subnet design, troubleshooting and network performance optimization
   - Infrastructure security and access policies
 ]
 
@@ -135,8 +101,7 @@
 #resume-item[
   - *Apache2* server administration and *SSL/TLS* certificate deployment
   - Secure architecture: authentication middleware, *CSRF* protection
-  - *Linux* user management and system permissions
-  - Firewall configuration and access hardening
+  - *Linux* user management, permissions, firewall configuration
 ]
 
 #resume-entry(
@@ -148,21 +113,7 @@
 #resume-item[
   - Virtualization with *VMware* and *Proxmox*: VM deployment, snapshot management
   - Complex network topology simulation (*VLAN*, *DHCP*, *DNS*, routing)
-  - *Linux* administration: user management, *SSH*, permissions, *Bash* scripting
-  - Infrastructure monitoring and service supervision
-]
-
-#resume-entry(
-  title: "IoT Weather Station",
-  location: "Personal project",
-  date: "2023 – 2024",
-  description: "IoT monitoring system",
-)
-#resume-item[
-  - Complete IoT system deployment with data transmission
-  - Wireless network configuration and communication protocols
-  - Data logging and monitoring interface
-  - Error handling and system supervision
+  - *Linux* administration: *SSH*, permissions, *Bash* scripting, monitoring
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────

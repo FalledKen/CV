@@ -10,7 +10,7 @@
     github:    author-info.github,
     linkedin:  author-info.linkedin,
     address:   author-info.address,
-    positions: ("Développeur Firmware", "Etudiant Ingénieur Informatique"),
+    positions: ("Développeur Firmware Embarqué", "Alternance – Oct. 2026 · 1 mois école / 1 mois entreprise"),
   ),
   date: datetime.today().display(),
   language: "fr",
@@ -18,6 +18,8 @@
   show-footer: false,
   profile-picture: none,
 )
+
+#set text(size: 12pt)
 
 // ─────────────────────────────────────────────────────────────────────────────
 = Formation
@@ -39,9 +41,6 @@
   date: "2023 – 2024",
   description: "EIGSI La Rochelle",
 )
-#resume-item[
-  - Mathématiques, physique, sciences de l'ingénieur, électronique de base
-]
 
 #resume-entry(
   title: "Baccalauréat général – Spécialités Maths / Physique / NSI",
@@ -56,7 +55,7 @@
 #resume-entry(
   title: "Développeur logiciel – Stage international",
   location: "Sindelfingen, Allemagne",
-  date: "Avr-Juil 2026",
+  date: "Avr. 2026 – en cours",
   description: "InnovaPhone AG",
 )
 #resume-item[
@@ -66,32 +65,15 @@
 ]
 
 #resume-entry(
-  title: "Hôte de caisse",
-  location: "Villeneuve-Loubet (06)",
-  date: "Sept. 2025 – Mars 2026",
-  description: "Grand Frais",
-)
-
-#resume-entry(
-  title: "Freelance – Annotation de données IA",
-  location: "Remote",
-  date: "Avr. 2025 – en cours",
-  description: "DataAnnotation",
-)
-#resume-item[
-  - Entraînement et évaluation de modèles d'IA
-  - Analyse et validation de réponses selon protocoles précis
-]
-
-#resume-entry(
-  title: "Stage ouvrier",
-  location: "France",
+  title: "Stage Ouvrier – Fabrication de pièces de précision",
+  location: "Région PACA",
   date: "Juil. – Août 2024",
-  description: "Leloutre Industrie",
+  description: "Leloutre Industrie (tôlerie de précision, sous-traitance industrielle)",
 )
 #resume-item[
-  - Découverte du milieu industriel
-  - Participation à l'usinage en tôlerie (découpe laser, poinçonnage)
+  - Programmation de machines à commande numérique (*découpeuse laser*, *poinçonneuse*)
+  - Contrôle qualité en continu : mesures dimensionnelles, respect des *tolérances de précision*
+  - Observation bureau d'études : lecture de plans techniques et chaîne conception → fabrication
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -101,7 +83,7 @@
   title: "Drone de sauvetage maritime – Responsable Firmware",
   location: "CESI Nice – CESI'Innov",
   date: "2024 – présent",
-  description: "Projet pluridisciplinaire (conception en cours)",
+  description: "Projet pluridisciplinaire",
 )
 #resume-item[
   - Développement firmware *from scratch* sur *ESP32* (C/C++)
@@ -111,33 +93,7 @@
   - Boucles de contrôle temps réel multiples avec correction d'erreurs
   - Communications embarquées : *UART*, *SPI*, retour vidéo *Walksnail*
   - Debug matériel via *JTAG* et personnalisation drivers
-]
-
-#resume-entry(
-  title: "Station Météorologique IoT",
-  location: "Projet personnel",
-  date: "2023 – 2024",
-  description: "Système de monitoring environnemental",
-)
-#resume-item[
-  - Système de monitoring environnemental complet (capteurs multiples)
-  - Acquisition et traitement de données temps réel avec calibration
-  - Communications sans fil et logging de données sur carte *SD*
-  - Gestion d'erreurs et validation de données capteurs
-  - Interface de visualisation et transmission de données
-]
-
-#resume-entry(
-  title: "Borne d'arcade pédagogique",
-  location: "EIGSI La Rochelle",
-  date: "2023 – 2024",
-  description: "Projet EIGSI",
-)
-#resume-item[
-  - Programmation *Arduino* : logique applicative, gestion interruptions, événements
-  - Gestion périphériques : carte SD, capteurs ultrasoniques
-  - Interface utilisateur embarquée avec système de quiz temporisé
-  - Architecture temps réel avec contraintes de timing strictes
+  - Documentation : #link("https://espaceportfolio.notion.site/Projet-drone-2b74e188c54d800c8c07e74d2ed1f3e7")[espaceportfolio.notion.site ↗]
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -153,11 +109,11 @@
 )
 #resume-skill-item(
   "Protocoles",
-  (strong("UART"), strong("SPI"), strong("I2C"), "CAN (notions)", "PWM"),
+  (strong("UART"), strong("SPI"), strong("I2C"), "CAN", "PWM"),
 )
 #resume-skill-item(
   "Temps réel",
-  (strong("Interruptions"), strong("Timers"), "Architecture événementielle", "Boucles de contrôle", "Notions FreeRTOS"),
+  (strong("Interruptions"), strong("Timers"), "Architecture événementielle", "Boucles de contrôle", "FreeRTOS"),
 )
 #resume-skill-item(
   "Capteurs/Actionneurs",

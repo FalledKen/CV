@@ -10,7 +10,7 @@
     github:    author-info.github,
     linkedin:  author-info.linkedin,
     address:   author-info.address,
-    positions: ("Firmware Developer", "Embedded Engineer"),
+    positions: ("Firmware Developer", "Work-Study – Oct. 2026 · 1 month school / 1 month company"),
   ),
   date: datetime.today().display(),
   language: "en",
@@ -18,6 +18,8 @@
   show-footer: false,
   profile-picture: none,
 )
+
+#set text(size: 12pt)
 
 // ─────────────────────────────────────────────────────────────────────────────
 = Education
@@ -39,9 +41,6 @@
   date: "2023 – 2024",
   description: "EIGSI La Rochelle",
 )
-#resume-item[
-  - Mathematics, physics, engineering sciences, basic electronics
-]
 
 #resume-entry(
   title: "General Baccalaureate – Math / Physics / Computer Science",
@@ -56,42 +55,13 @@
 #resume-entry(
   title: "Software Developer – International Internship",
   location: "Sindelfingen, Germany",
-  date: "Avr-Juil 2026",
+  date: "Apr. 2026 – ongoing",
   description: "InnovaPhone AG",
 )
 #resume-item[
   - Development in *Rust*: memory-safe systems language, close to low-level
   - Integration into existing software architecture, real professional environment
   - International collaboration in *professional English*
-]
-
-#resume-entry(
-  title: "Cashier Host",
-  location: "Villeneuve-Loubet (06), France",
-  date: "Sept. 2025 – Mar. 2026",
-  description: "Grand Frais",
-)
-
-#resume-entry(
-  title: "Freelance – AI Data Annotation",
-  location: "Remote",
-  date: "Apr. 2025 – present",
-  description: "DataAnnotation",
-)
-#resume-item[
-  - AI model training and evaluation
-  - Response analysis and validation following strict protocols
-]
-
-#resume-entry(
-  title: "Industrial Work Placement",
-  location: "France",
-  date: "Jul. – Aug. 2024",
-  description: "Leloutre Industrie",
-)
-#resume-item[
-  - Discovery of industrial manufacturing environment
-  - Sheet metal machining: laser cutting and punching operations
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -101,7 +71,7 @@
   title: "Maritime Rescue Drone – Firmware Lead",
   location: "CESI Nice – CESI'Innov",
   date: "2024 – present",
-  description: "Multidisciplinary project (design in progress)",
+  description: "Multidisciplinary project",
 )
 #resume-item[
   - *From-scratch* firmware development on *ESP32* (C/C++)
@@ -111,33 +81,7 @@
   - Multiple real-time control loops with error correction
   - Embedded communications: *UART*, *SPI*, *Walksnail* video feedback
   - Hardware debugging via *JTAG* and device driver customization
-]
-
-#resume-entry(
-  title: "IoT Weather Station",
-  location: "Personal project",
-  date: "2023 – 2024",
-  description: "Environmental monitoring system",
-)
-#resume-item[
-  - Complete environmental monitoring system (multiple sensors)
-  - Real-time data acquisition and processing with sensor calibration
-  - Wireless communication and *SD* card data logging
-  - Error handling and sensor data validation
-  - Data visualization interface and transmission
-]
-
-#resume-entry(
-  title: "Educational Arcade Machine",
-  location: "EIGSI La Rochelle",
-  date: "2023 – 2024",
-  description: "EIGSI Project",
-)
-#resume-item[
-  - *Arduino* programming: application logic, interrupt handling, events
-  - Peripheral management: SD card, ultrasonic sensors
-  - Embedded user interface with timed quiz system
-  - Real-time architecture with strict timing constraints
+  - Documentation: #link("https://espaceportfolio.notion.site/Projet-drone-2b74e188c54d800c8c07e74d2ed1f3e7")[espaceportfolio.notion.site ↗]
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -153,11 +97,11 @@
 )
 #resume-skill-item(
   "Protocols",
-  (strong("UART"), strong("SPI"), strong("I2C"), "CAN (basics)", "PWM"),
+  (strong("UART"), strong("SPI"), strong("I2C"), "CAN", "PWM"),
 )
 #resume-skill-item(
   "Real-time",
-  (strong("Interrupts"), strong("Timers"), "Event-driven architecture", "Control loops", "FreeRTOS basics"),
+  (strong("Interrupts"), strong("Timers"), "Event-driven architecture", "Control loops", "FreeRTOS"),
 )
 #resume-skill-item(
   "Sensors/Actuators",

@@ -10,7 +10,7 @@
     github:    author-info.github,
     linkedin:  author-info.linkedin,
     address:   author-info.address,
-    positions: ("Software Developer", "Software Engineer"),
+    positions: ("Software Developer", "Work-Study – Oct. 2026 · 1 month school / 1 month company"),
   ),
   date: datetime.today().display(),
   language: "en",
@@ -18,6 +18,8 @@
   show-footer: false,
   profile-picture: none,
 )
+
+#set text(size: 12pt)
 
 // ─────────────────────────────────────────────────────────────────────────────
 = Education
@@ -31,7 +33,6 @@
 #resume-item[
   - Software development, algorithms, software architecture
   - Networks, systems, cybersecurity fundamentals
-  - Supervised technical projects (see below)
 ]
 
 #resume-entry(
@@ -40,9 +41,6 @@
   date: "2023 – 2024",
   description: "EIGSI La Rochelle",
 )
-#resume-item[
-  - Mathematics, physics, engineering sciences, computer science
-]
 
 #resume-entry(
   title: "General Baccalaureate – Math / Physics / Computer Science",
@@ -57,7 +55,7 @@
 #resume-entry(
   title: "Software Developer – International Internship",
   location: "Sindelfingen, Germany",
-  date: "Avr-Juil 2026",
+  date: "Apr. 2026 – ongoing",
   description: "InnovaPhone AG",
 )
 #resume-item[
@@ -67,42 +65,13 @@
   - Collaboration in *professional English* within international team
 ]
 
-#resume-entry(
-  title: "Cashier Host",
-  location: "Villeneuve-Loubet (06), France",
-  date: "Sept. 2025 – Mar. 2026",
-  description: "Grand Frais",
-)
-
-#resume-entry(
-  title: "Freelance – AI Data Annotation",
-  location: "Remote",
-  date: "Apr. 2025 – present",
-  description: "DataAnnotation",
-)
-#resume-item[
-  - AI model training and evaluation
-  - Response analysis and validation following strict protocols
-]
-
-#resume-entry(
-  title: "Industrial Work Placement",
-  location: "France",
-  date: "Jul. – Aug. 2024",
-  description: "Leloutre Industrie",
-)
-#resume-item[
-  - Discovery of industrial manufacturing environment
-  - Sheet metal machining: laser cutting and punching operations
-]
-
 // ─────────────────────────────────────────────────────────────────────────────
 = Projects
 
 #resume-entry(
   title: "Full-Stack Web Application",
   location: "Personal project",
-  date: "Jan-Mars 2026",
+  date: "Jan – Mar 2026",
   description: "Complete web application",
 )
 #resume-item[
@@ -111,19 +80,6 @@
   - User input validation and sanitization
   - *Apache2* server administration and *SSL/TLS* certificate deployment
   - Relational database management with complex queries
-]
-
-#resume-entry(
-  title: "Conway's Game of Life – Optimized",
-  location: "Personal project",
-  date: "Nov 2025",
-  description: "Cellular automaton algorithm",
-)
-#resume-item[
-  - Cellular automaton implementation with recursive algorithms
-  - Adaptive grid for memory and performance optimization
-  - Dynamic data structures for real-time processing
-  - Algorithm optimization for large-scale systems
 ]
 
 #resume-entry(
@@ -138,28 +94,26 @@
 ]
 
 #resume-entry(
+  title: "Conway's Game of Life – Optimized",
+  location: "Personal project",
+  date: "Nov 2025",
+  description: "Cellular automaton algorithm",
+)
+#resume-item[
+  - Recursive implementation with adaptive grid for memory optimization
+  - Algorithm optimization and dynamic data structures for large-scale systems
+]
+
+#resume-entry(
   title: "Maritime Rescue Drone – Software Development",
   location: "CESI Nice – CESI'Innov",
   date: "2024 – present",
   description: "Multidisciplinary project",
 )
 #resume-item[
-  - Embedded firmware software architecture (*ESP32*, *C/C++*)
-  - Multiple real-time control loops with error correction
-  - Multi-peripheral integration: GPS, environmental sensors, SD logging
-  - Signal processing and hardware/software filtering
-]
-
-#resume-entry(
-  title: "Educational Arcade Machine",
-  location: "EIGSI La Rochelle",
-  date: "2023 – 2024",
-  description: "EIGSI Project",
-)
-#resume-item[
-  - Logic programming and event handling on *Arduino*
-  - User interface, SD card management, ultrasonic sensors
-  - Timed quiz system with interrupt handling
+  - Embedded firmware architecture (*ESP32*, *C/C++*), real-time control loops
+  - Multi-peripheral integration: GPS, sensors, SD logging, signal processing
+  - Documentation: #link("https://espaceportfolio.notion.site/Projet-drone-2b74e188c54d800c8c07e74d2ed1f3e7")[espaceportfolio.notion.site ↗]
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
