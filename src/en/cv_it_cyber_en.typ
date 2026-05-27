@@ -80,6 +80,35 @@
   - Technical troubleshooting and user support in international environment
 ]
 
+#resume-entry(
+  title: "Cashier Host",
+  location: "Villeneuve-Loubet (06), France",
+  date: "Sept. 2025 – Mar. 2026",
+  description: "Grand Frais",
+)
+
+#resume-entry(
+  title: "Freelance – AI Data Annotation",
+  location: "Remote",
+  date: "Apr. 2025 – present",
+  description: "DataAnnotation",
+)
+#resume-item[
+  - AI model training and evaluation
+  - Response analysis and validation following strict protocols
+]
+
+#resume-entry(
+  title: "Industrial Work Placement",
+  location: "France",
+  date: "Jul. – Aug. 2024",
+  description: "Leloutre Industrie",
+)
+#resume-item[
+  - Discovery of industrial manufacturing environment
+  - Sheet metal machining: laser cutting and punching operations
+]
+
 // ─────────────────────────────────────────────────────────────────────────────
 = Projects
 

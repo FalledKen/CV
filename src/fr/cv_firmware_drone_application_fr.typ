@@ -68,6 +68,35 @@
   - Optimisation performance et gestion mémoire système
 ]
 
+#resume-entry(
+  title: "Hôte de caisse",
+  location: "Villeneuve-Loubet (06)",
+  date: "Sept. 2025 – Mars 2026",
+  description: "Grand Frais",
+)
+
+#resume-entry(
+  title: "Freelance – Annotation de données IA",
+  location: "Remote",
+  date: "Avr. 2025 – en cours",
+  description: "DataAnnotation",
+)
+#resume-item[
+  - Entraînement et évaluation de modèles d'IA
+  - Analyse et validation de réponses selon protocoles précis
+]
+
+#resume-entry(
+  title: "Stage ouvrier",
+  location: "France",
+  date: "Juil. – Août 2024",
+  description: "Leloutre Industrie",
+)
+#resume-item[
+  - Découverte du milieu industriel
+  - Participation à l'usinage en tôlerie (découpe laser, poinçonnage)
+]
+
 // ─────────────────────────────────────────────────────────────────────────────
 = Projets Embarqués
 
